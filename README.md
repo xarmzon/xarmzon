@@ -8,6 +8,8 @@ I build fintech products end to end: the Go, C# and Node.js services, and the An
 
 **[Walk my portfolio](https://adelolakayodesamson.dev)** · **[The 60-second version](https://adelolakayodesamson.dev/quick)** · **[Download my CV](https://adelolakayodesamson.dev/cv.pdf)**
 
+<img src="kayode.webp" width="100%" alt="Kayode at his desk, smiling, in a headset, with code on the laptop in front of him." />
+
 ### On the line now
 
 - **[YALO](https://yalo.ng)**: Full-Stack Lead Developer. I own the backend and the frontend.
