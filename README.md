@@ -1,28 +1,46 @@
-### Hi there 👋, I'm Kayode Samson Adelola - but call me RastaXarm :grinning:
-#### :star: A Full-Stack Web. Dev., Teacher and Mathematician :star:
-![:star: I am a Full-Stack Web. Dev., Teacher, Mathematician :star:](https://github.com/xarmzon/xarmzon/blob/main/rasta_workspace.jpg)
+<a href="https://adelolakayodesamson.dev">
+  <img src="banner.svg" width="100%" alt="Kayode is on the line. Full-stack lead developer in fintech." />
+</a>
 
-A professional and talented Full-Stack Web Developer from Nigeria. A graduate of Mathematics Department, University of Ilorin, Ilorin Kwara State Nigeria.
+### Hi, I'm Kayode Samson Adelola. Online, I'm Rastaxarm.
 
-I build and develop websites with HTML, CSS and JavaScript and I have worked on the web for years with experience ranging from ReactJS, NextJs, TailwindCSS, TypeScript, ExpressJS(NodeJS), MongoDB, VueJS, Angular, Ionic mobile framework, ReactNative etc.
+I build fintech products end to end: the Go, C# and Node.js services, and the Angular and React screens on top of them.
 
-Being a diligent, hardworking, and result-oriented lad, I always strive hard towards achieving the best results on each project/task I lay my hands on and I am passionate about leveraging my diverse experience to solve challenging problems and create delightful experiences.
+**[Walk my portfolio](https://adelolakayodesamson.dev)** · **[The 60-second version](https://adelolakayodesamson.dev/quick)** · **[Download my CV](https://adelolakayodesamson.dev/cv.pdf)**
 
-I strengthened my skills in Web Development, Graphics Designs, and Teaching others by sharing and contributing to the IT community is something I enjoy doing, and it has become an important aspect of me and I enjoy sharing what I've learned.
+<img src="kayode.webp" width="100%" alt="Kayode at his desk, smiling, in a headset, with code on the laptop in front of him." />
 
+### On the line now
 
-STACKS: TYPESCRIPT / REACT / NEXT JS / ANGULARJS / FLUTTER / REACT-NATIVE / IONIC-FRAMEWORK / PYTHON / HTML / CSS / JS / MONGODB / TAILWIND CSS / LATEX
+- **[YALO](https://yalo.ng)**: Full-Stack Lead Developer. I own the backend and the frontend.
+- **[Penaid](https://penaid.co)**: Senior Developer, working across the whole platform.
+- **Cousant**: Consultant Software Developer, building admin frontends and Zoho extensions.
+- **[Mayovest](https://mayovest.com)**: Website Developer. I built the site and look after it.
 
-- 😄 Pronouns: He/Him 
+<picture>
+  <source media="(max-width: 600px)" srcset="tools-phone.svg" />
+  <img src="tools.svg" width="100%" alt="What I work with. APIs: Go, C#, ASP.NET Core, TypeScript, Node.js. Screens: Angular, React, Next.js, TanStack, Tailwind CSS. Cloud: AWS Lambda, SQS, SNS, API Gateway. Data: PostgreSQL, SQL Server, MongoDB, Redis. Zoho: Deluge, CRM widgets, Sigma, Desk. Sites: WordPress, PHP." />
+</picture>
 
+### Things I've built in the open
 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/xarmzon)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/dev-dot-to.svg' alt='dev' height='40'>](https://dev.to/xarmzon)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/rastaxarm/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg' alt='instagram' height='40'>](https://www.instagram.com/rastaxarm/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg' alt='twitter' height='40'>](https://twitter.com/rastaxarm)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/reddit.svg' alt='Reddit' height='40'>](https://www.reddit.com/user/rastaxarm)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/icloud.svg' alt='website' height='40'>](https://rasta-sigma.vercel.app/)  
+- **[kayode-portfolio](https://github.com/xarmzon/kayode-portfolio)**: my portfolio, a walk through a forest wired like a telephone switchboard. TanStack Start on Cloudflare Workers.
+- **[trainee-certificates-manager](https://github.com/xarmzon/trainee-certificates-manager-wordpress-plugin)**: a WordPress plugin for trainee certificates, used on mayovest.com.
+- **[rasta-video-carousel](https://github.com/xarmzon/rasta-video-carousel)**: a video carousel plugin for WordPress.
+- **[mathsnet](https://github.com/xarmzon/mathsnet)**: a video streaming app for learning mathematics.
+- **[digitavote](https://github.com/xarmzon/digitavote)**: online voting for schools and organizations.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=xarmzon)](https://github.com/anuraghazra/github-readme-stats)
+### Teacher and mathematician
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=xarmzon&show_icons=true)  
+I studied Mathematics at the University of Ilorin, and I've been teaching people to code since 2017. I started with C++, Fortran and LaTeX. Then came the web: HTML, CSS, JavaScript and React. Right now I'm training interns at Penaid in Angular, and in backend development with JavaScript and TypeScript.
 
-![GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=xarmzon)  
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/xarmzon/xarmzon/stats/streak-phone.svg" />
+  <img src="https://raw.githubusercontent.com/xarmzon/xarmzon/stats/streak.svg" width="100%" alt="My GitHub contributions, longest streak and current streak, redrawn every day." />
+</picture>
 
-![GitHub streak stats](https://github-readme-streak-stats.herokuapp.com/?user=xarmzon)  
+### Ring the line
 
+I'm open to a new role or freelance work: **[xarmzon@gmail.com](mailto:xarmzon@gmail.com)**
+
+[LinkedIn](https://www.linkedin.com/in/rastaxarm/) · [X](https://x.com/rastaxarm) · [DEV](https://dev.to/xarmzon) · [Instagram](https://www.instagram.com/rastaxarm/) · [Reddit](https://www.reddit.com/user/rastaxarm)
