@@ -1,0 +1,29 @@
+# Redraws the contributions card every day and puts it on the "stats" branch,
+# so main keeps a clean history.
+name: Contributions card
+on:
+  schedule:
+    - cron: '17 5 * * *'
+    - cron: '17 21 * * *'
+  push:
+    paths: ['scripts/**', '.github/workflows/streak.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: stats
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/streak.mjs "$RUNNER_TEMP/card"
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: |
+          git switch --orphan stats
+          cp "$RUNNER_TEMP"/card/*.svg .
+          git add streak.svg streak-phone.svg
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Redraw the contributions card'
+          git push --force origin stats

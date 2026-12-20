@@ -15,16 +15,10 @@ I build fintech products end to end: the Go, C# and Node.js services, and the An
 - **Cousant**: Consultant Software Developer, building admin frontends and Zoho extensions.
 - **[Mayovest](https://mayovest.com)**: Website Developer. I built the site and look after it.
 
-### What I work with
-
-| Area | Tools |
-|---|---|
-| **Languages** | TypeScript, C#, Go, Deluge |
-| **Frontend** | Angular, React, Next.js, TanStack, Tailwind CSS |
-| **Backend** | Node.js, ASP.NET Core, EF Core, Express |
-| **Cloud** | AWS Lambda, SQS, SNS, API Gateway, S3, Docker |
-| **Data** | MongoDB, PostgreSQL, SQL Server, Redis |
-| **Zoho** | CRM widgets, Sigma extensions, Desk, Books |
+<picture>
+  <source media="(max-width: 600px)" srcset="tools-phone.svg" />
+  <img src="tools.svg" width="100%" alt="What I work with. APIs: Go, C#, ASP.NET Core, TypeScript, Node.js. Screens: Angular, React, Next.js, TanStack, Tailwind CSS. Cloud: AWS Lambda, SQS, SNS, API Gateway. Data: PostgreSQL, SQL Server, MongoDB, Redis. Zoho: Deluge, CRM widgets, Sigma, Desk. Sites: WordPress, PHP." />
+</picture>
 
 ### Things I've built in the open
 
@@ -36,7 +30,12 @@ I build fintech products end to end: the Go, C# and Node.js services, and the An
 
 ### Teacher and mathematician
 
-I studied Mathematics at the University of Ilorin and taught programming from 2017 to 2026: C++, Fortran and LaTeX first, then JavaScript and React.
+I studied Mathematics at the University of Ilorin, and I've been teaching people to code since 2017. I started with C++, Fortran and LaTeX. Now it's the web: HTML, CSS, JavaScript, React, Angular, and backend with JavaScript and TypeScript.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/xarmzon/xarmzon/stats/streak-phone.svg" />
+  <img src="https://raw.githubusercontent.com/xarmzon/xarmzon/stats/streak.svg" width="100%" alt="My GitHub contributions, longest streak and current streak, redrawn every day." />
+</picture>
 
 ### Ring the line
 
