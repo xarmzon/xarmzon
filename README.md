@@ -32,7 +32,7 @@ I build fintech products end to end: the Go, C# and Node.js services, and the An
 
 ### Teacher and mathematician
 
-I studied Mathematics at the University of Ilorin, and I've been teaching people to code since 2017. I started with C++, Fortran and LaTeX. Now it's the web: HTML, CSS, JavaScript, React, Angular, and backend with JavaScript and TypeScript.
+I studied Mathematics at the University of Ilorin, and I've been teaching people to code since 2017. I started with C++, Fortran and LaTeX. Then came the web: HTML, CSS, JavaScript and React. Right now I'm training interns at Penaid in Angular, and in backend development with JavaScript and TypeScript.
 
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/xarmzon/xarmzon/stats/streak-phone.svg" />
